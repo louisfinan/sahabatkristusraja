@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sahabat Kristus Raja | Tour & Pilgrimage</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #243247;
+}
+
+header {
+  background: linear-gradient(135deg,#10243d,#234b70);
+  color: white;
+  text-align: center;
+  padding: 55px 20px 40px;
+}
+
+.logo {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+header h1 {
+  color: #f1cf82;
+  font-size: 30px;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.hero {
+  background:
+    linear-gradient(#10243d77,#10243dcc),
+    url('https://images.unsplash.com/photo-1548013146-72479768bada?w=1400');
+  background-size: cover;
+  background-position: center;
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 35px 20px;
+  color: white;
+}
+
+.hero h2 {
+  color: #f1cf82;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-title h2 {
+  color: #183754;
+  font-size: 25px;
+}
+
+.section-title p {
+  color: #777;
+  margin-top: 10px;
+}
+
+.tour-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit,minmax(240px,1fr));
+  gap: 22px;
+}
+
+.tour-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #00000012;
+  transition: .3s;
+}
+
+.tour-card:hover {
+  transform: translateY(-6px);
+}
+
+.tour-card img {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+}
+
+.tour-content {
+  padding: 20px;
+}
+
+.tour-content h3 {
+  color: #183754;
+  margin-bottom: 10px;
+  font-size: 19px;
+}
+
+.tour-content p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.tour-btn {
+  display: block;
+  background: #183754;
+  color: #f1cf82;
+  text-align: center;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+.tour-btn:hover {
+  background: #b28a40;
+  color: white;
+}
+
+footer {
+  background: #10243d;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+  margin-top: 50px;
+}
+
+footer h3 {
+  color: #f1cf82;
+  margin-bottom: 10px;
+}
+
+footer p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">✝</div>
+  <h1>SAHABAT KRISTUS RAJA</h1>
+  <p>TOUR • PILGRIMAGE • ADVENTURE</p>
+  <p>Berziarah, Berwisata dan Bersaudara dalam Iman</p>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Jelajahi Perjalanan Iman Kita</h2>
+    <p>
+      Satu perjalanan, sejuta pengalaman.<br>
+      Temukan seluruh program perjalanan kami di sini.
+    </p>
+  </div>
+</section>
+
+<div class="container">
+
+  <div class="section-title">
+    <h2>PROGRAM PERJALANAN</h2>
+    <p>Pilih perjalanan dan buka informasi lengkapnya.</p>
+  </div>
+
+  <div class="tour-grid">
+
+    <!-- VATIKAN -->
+    <div class="tour-card">
+      <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=700"
+      alt="Ziarah Eropa">
+      <div class="tour-content">
+        <h3>Ziarah Vatikan 2027</h3>
+        <p>2–24 April 2027<br>
+        Roma, Vatikan, Assisi dan perjalanan ziarah Eropa.</p>
+        <a href="LINK_VATIKAN" class="tour-btn">
+          LIHAT INFORMASI →
+        </a>
+      </div>
+    </div>
+
+    <!-- INDONESIA -->
+    <div class="tour-card">
+      <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=700"
+      alt="Wisata Indonesia">
+      <div class="tour-content">
+        <h3>Ziarah & Wisata Indonesia 2027</h3>
+        <p>22 Juni – 7 Juli 2027<br>
+        Yogyakarta, Surabaya, Bali dan berbagai destinasi.</p>
+        <a href="LINK_INDONESIA" class="tour-btn">
+          LIHAT INFORMASI →
+        </a>
+      </div>
+    </div>
+
+    <!-- VIETNAM -->
+    <div class="tour-card">
+      <img src="https://images.unsplash.com/photo-1528127269322-539801943592?w=700"
+      alt="Vietnam">
+      <div class="tour-content">
+        <h3>Ziarah Vietnam</h3>
+        <p>Perjalanan iman menuju Bunda Maria La Vang dan destinasi Katolik Vietnam.</p>
+        <a href="LINK_VIETNAM" class="tour-btn">
+          LIHAT INFORMASI →
+        </a>
+      </div>
+    </div>
+
+    <!-- THAILAND -->
+    <div class="tour-card">
+      <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=700"
+      alt="Thailand">
+      <div class="tour-content">
+        <h3>Thailand – Penang</h3>
+        <p>29 Desember 2026 – 6 Januari 2027<br>
+        Phuket, Bangkok, Pattaya, Hatyai dan Penang.</p>
+        <a href="LINK_THAILAND" class="tour-btn">
+          LIHAT INFORMASI →
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <h3>SAHABAT KRISTUS RAJA</h3>
+  <p>Travel with Faith • Journey with Love</p>
+  <p>© 2026 Sahabat Kristus Raja</p>
+</footer>
+
+</body>
+</html>
