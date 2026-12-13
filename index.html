@@ -1,10 +1,10 @@
 
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Sahabat Kristus Raja | Tour & Pilgrimage</title>
 
 <style>
@@ -20,16 +20,18 @@ body {
   color: #243247;
 }
 
+/* HEADER */
 header {
   background: linear-gradient(135deg,#10243d,#234b70);
   color: white;
   text-align: center;
-  padding: 55px 20px 40px;
+  padding: 45px 20px;
 }
 
 .logo {
   font-size: 42px;
   margin-bottom: 12px;
+  color: #f1cf82;
 }
 
 header h1 {
@@ -44,13 +46,14 @@ header p {
   line-height: 1.7;
 }
 
+/* HERO */
 .hero {
   background:
     linear-gradient(#10243d77,#10243dcc),
     url('https://images.unsplash.com/photo-1548013146-72479768bada?w=1400');
   background-size: cover;
   background-position: center;
-  min-height: 260px;
+  min-height: 280px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -65,9 +68,10 @@ header p {
   margin-bottom: 15px;
 }
 
+/* CONTAINER */
 .container {
-  max-width: 1050px;
-  margin: 40px auto;
+  max-width: 1100px;
+  margin: 45px auto;
   padding: 0 20px;
 }
 
@@ -78,7 +82,7 @@ header p {
 
 .section-title h2 {
   color: #183754;
-  font-size: 25px;
+  font-size: 26px;
 }
 
 .section-title p {
@@ -86,28 +90,30 @@ header p {
   margin-top: 10px;
 }
 
+/* TOUR GRID */
 .tour-grid {
   display: grid;
   grid-template-columns:
-    repeat(auto-fit,minmax(240px,1fr));
-  gap: 22px;
+    repeat(auto-fit,minmax(250px,1fr));
+  gap: 24px;
 }
 
+/* TOUR CARD */
 .tour-card {
   background: white;
-  border-radius: 14px;
+  border-radius: 15px;
   overflow: hidden;
   box-shadow: 0 5px 20px #00000012;
   transition: .3s;
 }
 
 .tour-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-5px);
 }
 
 .tour-card img {
   width: 100%;
-  height: 175px;
+  height: 185px;
   object-fit: cover;
 }
 
@@ -125,25 +131,46 @@ header p {
   color: #666;
   font-size: 14px;
   line-height: 1.6;
-  margin-bottom: 18px;
+  margin-bottom: 15px;
 }
 
-.tour-btn {
+/* STATUS */
+.tour-status {
+  display: inline-block;
+  background: #f3ead5;
+  color: #78591d;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  margin-bottom: 12px;
+}
+
+/* FOUR BUTTONS */
+.tour-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+
+.tour-actions a {
   display: block;
   background: #183754;
   color: #f1cf82;
   text-align: center;
   text-decoration: none;
-  padding: 12px;
+  padding: 12px 5px;
   border-radius: 7px;
+  font-size: 12px;
   font-weight: bold;
+  transition: .3s;
 }
 
-.tour-btn:hover {
+.tour-actions a:hover {
   background: #b28a40;
   color: white;
 }
 
+/* FOOTER */
 footer {
   background: #10243d;
   color: white;
@@ -162,11 +189,26 @@ footer p {
   line-height: 1.8;
 }
 
+/* MOBILE */
+@media(max-width:500px) {
+  header h1 {
+    font-size: 23px;
+  }
+
+  .hero h2 {
+    font-size: 23px;
+  }
+
+  .tour-grid {
+    grid-template-columns: 1fr;
+  }
+}
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
 <header>
   <div class="logo">✝</div>
   <h1>SAHABAT KRISTUS RAJA</h1>
@@ -174,6 +216,7 @@ footer p {
   <p>Berziarah, Berwisata dan Bersaudara dalam Iman</p>
 </header>
 
+<!-- HERO -->
 <section class="hero">
   <div>
     <h2>Jelajahi Perjalanan Iman Kita</h2>
@@ -184,11 +227,12 @@ footer p {
   </div>
 </section>
 
+<!-- PROGRAM PERJALANAN -->
 <div class="container">
 
   <div class="section-title">
     <h2>PROGRAM PERJALANAN</h2>
-    <p>Pilih perjalanan dan buka informasi lengkapnya.</p>
+    <p>Pilih program dan dapatkan informasi lengkap.</p>
   </div>
 
   <div class="tour-grid">
@@ -196,65 +240,104 @@ footer p {
     <!-- VATIKAN -->
     <div class="tour-card">
       <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=700"
-      alt="Ziarah Eropa">
+      alt="Ziarah Vatikan">
+
       <div class="tour-content">
+        <span class="tour-status">PROGRAM 2027</span>
         <h3>Ziarah Vatikan 2027</h3>
-        <p>2–24 April 2027<br>
-        Roma, Vatikan, Assisi dan perjalanan ziarah Eropa.</p>
-        <a href="LINK_VATIKAN" class="tour-btn">
-          LIHAT INFORMASI →
-        </a>
+
+        <p>
+          2–24 April 2027<br>
+          Roma • Vatikan • Assisi • Italia
+        </p>
+
+        <div class="tour-actions">
+          <a href="https://wa.me/62NOMORANDA">☏ WhatsApp</a>
+          <a href="LINK_BROSUR_VATIKAN" target="_blank">▣ Brosur PDF</a>
+          <a href="LINK_ITINERARY_VATIKAN" target="_blank">▤ Itinerary</a>
+          <a href="LINK_FORM_VATIKAN" target="_blank">✎ Pendaftaran</a>
+        </div>
       </div>
     </div>
 
     <!-- INDONESIA -->
     <div class="tour-card">
       <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=700"
-      alt="Wisata Indonesia">
+      alt="Ziarah Indonesia">
+
       <div class="tour-content">
+        <span class="tour-status">PROGRAM 2027</span>
         <h3>Ziarah & Wisata Indonesia 2027</h3>
-        <p>22 Juni – 7 Juli 2027<br>
-        Yogyakarta, Surabaya, Bali dan berbagai destinasi.</p>
-        <a href="LINK_INDONESIA" class="tour-btn">
-          LIHAT INFORMASI →
-        </a>
+
+        <p>
+          22 Juni – 7 Juli 2027<br>
+          Yogyakarta • Surabaya • Bali
+        </p>
+
+        <div class="tour-actions">
+          <a href="https://wa.me/62NOMORANDA">☏ WhatsApp</a>
+          <a href="LINK_BROSUR_INDONESIA" target="_blank">▣ Brosur PDF</a>
+          <a href="LINK_ITINERARY_INDONESIA" target="_blank">▤ Itinerary</a>
+          <a href="LINK_FORM_INDONESIA" target="_blank">✎ Pendaftaran</a>
+        </div>
       </div>
     </div>
 
     <!-- VIETNAM -->
     <div class="tour-card">
       <img src="https://images.unsplash.com/photo-1528127269322-539801943592?w=700"
-      alt="Vietnam">
+      alt="Ziarah Vietnam">
+
       <div class="tour-content">
+        <span class="tour-status">ARSIP PERJALANAN</span>
         <h3>Ziarah Vietnam</h3>
-        <p>Perjalanan iman menuju Bunda Maria La Vang dan destinasi Katolik Vietnam.</p>
-        <a href="LINK_VIETNAM" class="tour-btn">
-          LIHAT INFORMASI →
-        </a>
+
+        <p>
+          12–24 Oktober 2026<br>
+          Đà Nẵng • Huế • La Vang • Ho Chi Minh
+        </p>
+
+        <div class="tour-actions">
+          <a href="https://wa.me/62NOMORANDA">☏ WhatsApp</a>
+          <a href="LINK_BROSUR_VIETNAM" target="_blank">▣ Brosur PDF</a>
+          <a href="LINK_ITINERARY_VIETNAM" target="_blank">▤ Itinerary</a>
+          <a href="LINK_DOKUMENTASI_VIETNAM" target="_blank">▤ Dokumentasi</a>
+        </div>
       </div>
     </div>
 
-    <!-- THAILAND -->
+    <!-- THAILAND PENANG -->
     <div class="tour-card">
       <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=700"
-      alt="Thailand">
+      alt="Thailand dan Penang">
+
       <div class="tour-content">
+        <span class="tour-status">PROGRAM 2026–2027</span>
         <h3>Thailand – Penang</h3>
-        <p>29 Desember 2026 – 6 Januari 2027<br>
-        Phuket, Bangkok, Pattaya, Hatyai dan Penang.</p>
-        <a href="LINK_THAILAND" class="tour-btn">
-          LIHAT INFORMASI →
-        </a>
+
+        <p>
+          29 Desember 2026 – 6 Januari 2027<br>
+          Phuket • Bangkok • Pattaya • Hatyai • Penang
+        </p>
+
+        <div class="tour-actions">
+          <a href="https://wa.me/62NOMORANDA">☏ WhatsApp</a>
+          <a href="LINK_BROSUR_THAILAND" target="_blank">▣ Brosur PDF</a>
+          <a href="LINK_ITINERARY_THAILAND" target="_blank">▤ Itinerary</a>
+          <a href="LINK_FORM_THAILAND" target="_blank">✎ Pendaftaran</a>
+        </div>
       </div>
     </div>
 
   </div>
 </div>
 
+<!-- FOOTER -->
 <footer>
   <h3>SAHABAT KRISTUS RAJA</h3>
   <p>Travel with Faith • Journey with Love</p>
   <p>© 2026 Sahabat Kristus Raja</p>
+  <p>Berziarah • Berwisata • Bersaudara</p>
 </footer>
 
 </body>
