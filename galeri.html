@@ -343,13 +343,15 @@ footer p {
 
   <!-- FILTER -->
   <div class="filters">
-    <button class="active" onclick="filterGallery('all',this)">SEMUA</button>
-    <button onclick="filterGallery('vietnam',this)">VIETNAM</button>
-    <button onclick="filterGallery('thailand',this)">THAILAND</button>
-    <button onclick="filterGallery('indonesia',this)">INDONESIA</button>
-    <button onclick="filterGallery('vatikan',this)">VATIKAN</button>
-    <button onclick="filterGallery('kegiatan',this)">KEGIATAN</button>
-  </div>
+  <button class="active" onclick="filterGallery('all',this)">SEMUA</button>
+  <button onclick="filterGallery('vietnam',this)">VIETNAM</button>
+  <button onclick="filterGallery('thailand',this)">THAILAND</button>
+  <button onclick="filterGallery('singapore',this)">SINGAPORE</button>
+  <button onclick="filterGallery('malaysia',this)">MALAYSIA</button>
+  <button onclick="filterGallery('indonesia',this)">INDONESIA</button>
+  <button onclick="filterGallery('vatikan',this)">VATIKAN</button>
+  <button onclick="filterGallery('kegiatan',this)">KEGIATAN</button>
+</div>
 
   <!-- FOTO GRID -->
   <div class="gallery-grid" id="gallery">
@@ -437,6 +439,47 @@ footer p {
         <p>Jejak Sejarah Gereja</p>
       </div>
     </div>
+    <!-- SINGAPORE -->
+<div class="gallery-item" data-category="singapore"
+  onclick="openImage(this)">
+  <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=900"
+  alt="Singapore Marina Bay">
+  <div class="gallery-caption">
+    <h3>Singapore</h3>
+    <p>Marina Bay dan Keindahan Kota</p>
+  </div>
+</div>
+
+<div class="gallery-item" data-category="singapore"
+  onclick="openImage(this)">
+  <img src="https://images.unsplash.com/photo-1508964942454-1a56651d54ac?w=900"
+  alt="Singapore City">
+  <div class="gallery-caption">
+    <h3>Singapore City</h3>
+    <p>Perjalanan dan Kebersamaan</p>
+  </div>
+</div>
+
+<!-- MALAYSIA -->
+<div class="gallery-item" data-category="malaysia"
+  onclick="openImage(this)">
+  <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=900"
+  alt="Kuala Lumpur Malaysia">
+  <div class="gallery-caption">
+    <h3>Malaysia</h3>
+    <p>Kuala Lumpur dan Menara Kembar</p>
+  </div>
+</div>
+
+<div class="gallery-item" data-category="malaysia"
+  onclick="openImage(this)">
+  <img src="https://images.unsplash.com/photo-1582653280643-7c4c7d6c4f4b?w=900"
+  alt="Malaysia">
+  <div class="gallery-caption">
+    <h3>Pesona Malaysia</h3>
+    <p>Wisata dan Persaudaraan</p>
+  </div>
+</div>
 
     <!-- KEGIATAN -->
     <div class="gallery-item" data-category="kegiatan"
