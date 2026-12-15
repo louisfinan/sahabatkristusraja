@@ -4,7 +4,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Galeri Foto | Sahabat Kristus Raja</title>
 
 <style>
@@ -176,8 +175,9 @@ header p {
   left: 0;
   right: 0;
   padding: 35px 17px 17px;
-  background: linear-gradient(transparent,#10243deF);
+  background: linear-gradient(transparent,#10243def);
   color: white;
+  pointer-events: none;
 }
 
 .gallery-caption h3 {
@@ -188,39 +188,6 @@ header p {
 
 .gallery-caption p {
   font-size: 12px;
-}
-
-/* LIGHTBOX */
-.lightbox {
-  display: none;
-  position: fixed;
-  z-index: 1000;
-  inset: 0;
-  background: #071321ed;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-}
-
-.lightbox.show {
-  display: flex;
-}
-
-.lightbox img {
-  max-width: 95%;
-  max-height: 85vh;
-  object-fit: contain;
-  border: 3px solid #f1cf82;
-  border-radius: 8px;
-}
-
-.close {
-  position: absolute;
-  top: 20px;
-  right: 28px;
-  color: white;
-  font-size: 38px;
-  cursor: pointer;
 }
 
 /* ALBUM */
@@ -343,34 +310,30 @@ footer p {
 
   <!-- FILTER -->
   <div class="filters">
-  <button class="active" onclick="filterGallery('all',this)">SEMUA</button>
-  <button onclick="filterGallery('vietnam',this)">VIETNAM</button>
-  <button onclick="filterGallery('thailand',this)">THAILAND</button>
-  <button onclick="filterGallery('singapore',this)">SINGAPORE</button>
-  <button onclick="filterGallery('malaysia',this)">MALAYSIA</button>
-  <button onclick="filterGallery('indonesia',this)">INDONESIA</button>
-  <button onclick="filterGallery('vatikan',this)">VATIKAN</button>
-  <button onclick="filterGallery('kegiatan',this)">KEGIATAN</button>
-</div>
+    <button class="active" onclick="filterGallery('all',this)">SEMUA</button>
+    <button onclick="filterGallery('vietnam',this)">VIETNAM</button>
+    <button onclick="filterGallery('thailand',this)">THAILAND</button>
+    <button onclick="filterGallery('singapore',this)">SINGAPORE</button>
+    <button onclick="filterGallery('malaysia',this)">MALAYSIA</button>
+    <button onclick="filterGallery('indonesia',this)">INDONESIA</button>
+    <button onclick="filterGallery('vatikan',this)">VATIKAN</button>
+    <button onclick="filterGallery('kegiatan',this)">KEGIATAN</button>
+  </div>
 
   <!-- FOTO GRID -->
   <div class="gallery-grid" id="gallery">
 
     <!-- VIETNAM -->
-    <div class="gallery-item" data-category="vietnam"
-      onclick="openImage(this)">
-      <img src="https://images.unsplash.com/photo-1528127269322-539801943592?w=900"
-      alt="Perjalanan Vietnam">
+    <div class="gallery-item" data-category="vietnam" onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1528127269322-539801943592?w=900" alt="Perjalanan Vietnam">
       <div class="gallery-caption">
         <h3>Vietnam</h3>
         <p>Perjalanan Ziarah dan Wisata</p>
       </div>
     </div>
 
-    <div class="gallery-item" data-category="vietnam"
-      onclick="openImage(this)">
-      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900"
-      alt="Pemandangan perjalanan">
+    <div class="gallery-item" data-category="vietnam" onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Pemandangan perjalanan">
       <div class="gallery-caption">
         <h3>Kenangan Vietnam</h3>
         <p>Perjalanan Penuh Pengalaman</p>
@@ -378,20 +341,16 @@ footer p {
     </div>
 
     <!-- THAILAND -->
-    <div class="gallery-item" data-category="thailand"
-      onclick="openImage(this)">
-      <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=900"
-      alt="Bangkok Thailand">
+    <div class="gallery-item" data-category="thailand" onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=900" alt="Bangkok Thailand">
       <div class="gallery-caption">
         <h3>Thailand</h3>
         <p>Bangkok dan Sekitarnya</p>
       </div>
     </div>
 
-    <div class="gallery-item" data-category="thailand"
-      onclick="openImage(this)">
-      <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=900"
-      alt="Wisata Thailand">
+    <div class="gallery-item" data-category="thailand" onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=900" alt="Wisata Thailand">
       <div class="gallery-caption">
         <h3>Wisata Thailand</h3>
         <p>Perjalanan Bersama</p>
@@ -399,20 +358,16 @@ footer p {
     </div>
 
     <!-- INDONESIA -->
-    <div class="gallery-item" data-category="indonesia"
-      onclick="openImage(this)">
-      <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900"
-      alt="Bali Indonesia">
+    <div class="gallery-item" data-category="indonesia" onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900" alt="Bali Indonesia">
       <div class="gallery-caption">
         <h3>Indonesia</h3>
         <p>Pesona Pulau Bali</p>
       </div>
     </div>
 
-    <div class="gallery-item" data-category="indonesia"
-      onclick="openImage(this)">
-      <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=900"
-      alt="Pemandangan Indonesia">
+    <div class="gallery-item" data-category="indonesia" onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=900" alt="Pemandangan Indonesia">
       <div class="gallery-caption">
         <h3>Pesona Nusantara</h3>
         <p>Wisata dan Kebersamaan</p>
@@ -420,72 +375,65 @@ footer p {
     </div>
 
     <!-- VATIKAN -->
-    <div class="gallery-item" data-category="vatikan"
-      onclick="openImage(this)">
-      <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?w=900"
-      alt="Roma Italia">
+    <div class="gallery-item" data-category="vatikan" onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?w=900" alt="Roma Italia">
       <div class="gallery-caption">
         <h3>Roma dan Vatikan</h3>
         <p>Perjalanan Ziarah Iman</p>
       </div>
     </div>
 
-    <div class="gallery-item" data-category="vatikan"
-      onclick="openImage(this)">
-      <img src="https://images.unsplash.com/photo-1525874684015-58379d421a52?w=900"
-      alt="Italia">
+    <div class="gallery-item" data-category="vatikan" onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1525874684015-58379d421a52?w=900" alt="Italia">
       <div class="gallery-caption">
         <h3>Italia</h3>
         <p>Jejak Sejarah Gereja</p>
       </div>
     </div>
+
     <!-- SINGAPORE -->
-<div class="gallery-item" data-category="singapore"
-  onclick="openImage(this)">
-  <a href="https://sites.google.com/view/kedatangan-paus-fransiskus/home"><img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=900"
-  alt="Singapore Marina Bay" border="0"></a>
-  <div class="gallery-caption">
-    <h3>Singapore</h3>
-    <p>Marina Bay dan Keindahan Kota</p>
-  </div>
-</div>
+    <div class="gallery-item"
+         data-category="singapore"
+         data-link="https://sites.google.com/view/kedatangan-paus-fransiskus/home"
+         onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=900" alt="Singapore Marina Bay">
+      <div class="gallery-caption">
+        <h3>Singapore</h3>
+        <p>Marina Bay dan Keindahan Kota</p>
+      </div>
+    </div>
 
-<div class="gallery-item" data-category="singapore"
-  onclick="openImage(this)">
-  <img src="https://images.unsplash.com/photo-1508964942454-1a56651d54ac?w=900"
-  alt="Singapore City">
-  <div class="gallery-caption">
-    <h3>Singapore City</h3>
-    <p>Perjalanan dan Kebersamaan</p>
-  </div>
-</div>
+    <div class="gallery-item" data-category="singapore" onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1508964942454-1a56651d54ac?w=900" alt="Singapore City">
+      <div class="gallery-caption">
+        <h3>Singapore City</h3>
+        <p>Perjalanan dan Kebersamaan</p>
+      </div>
+    </div>
 
-<!-- MALAYSIA -->
-<div class="gallery-item" data-category="malaysia"
-  onclick="openImage(this)">
-  <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=900"
-  alt="Kuala Lumpur Malaysia">
-  <div class="gallery-caption">
-    <h3>Malaysia</h3>
-    <p>Kuala Lumpur dan Menara Kembar</p>
-  </div>
-</div>
+    <!-- MALAYSIA -->
+    <div class="gallery-item" data-category="malaysia" onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=900" alt="Kuala Lumpur Malaysia">
+      <div class="gallery-caption">
+        <h3>Malaysia</h3>
+        <p>Kuala Lumpur dan Menara Kembar</p>
+      </div>
+    </div>
 
-<div class="gallery-item" data-category="malaysia"
-  onclick="openImage(this)">
-  <a href="https://sites.google.com/view/sahabat-kristus-raja/beranda"><img src="https://images.unsplash.com/photo-1582653280643-7c4c7d6c4f4b?w=900"
-  alt="Malaysia" border="0"></a>
-  <div class="gallery-caption">
-    <h3>Pesona Malaysia</h3>
-    <p>Wisata dan Persaudaraan</p>
-  </div>
-</div>
+    <div class="gallery-item"
+         data-category="malaysia"
+         data-link="https://sites.google.com/view/sahabat-kristus-raja/beranda"
+         onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1582653280643-7c4c7d6c4f4b?w=900" alt="Malaysia">
+      <div class="gallery-caption">
+        <h3>Pesona Malaysia</h3>
+        <p>Wisata dan Persaudaraan</p>
+      </div>
+    </div>
 
     <!-- KEGIATAN -->
-    <div class="gallery-item" data-category="kegiatan"
-      onclick="openImage(this)">
-      <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=900"
-      alt="Kebersamaan">
+    <div class="gallery-item" data-category="kegiatan" onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=900" alt="Kebersamaan">
       <div class="gallery-caption">
         <h3>Kebersamaan</h3>
         <p>Persaudaraan dalam Iman</p>
@@ -495,13 +443,7 @@ footer p {
   </div>
 </div>
 
-<!-- LIGHTBOX -->
-<div class="lightbox" id="lightbox" onclick="closeImage()">
-  <span class="close">&times;</span>
-  <img id="lightboxImage" src="" alt="Foto galeri">
-</div>
-
-<!-- GOOGLE PHOTOS ALBUM -->
+<!-- ALBUM FOTO LENGKAP -->
 <section class="album-section">
   <h2>ALBUM FOTO LENGKAP</h2>
   <p>
@@ -512,7 +454,7 @@ footer p {
   <a href="LINK_GOOGLE_PHOTOS_ANDA"
      class="album-button"
      target="_blank"
-     rel="noopener">
+     rel="noopener noreferrer">
     📸 BUKA ALBUM FOTO
   </a>
 </section>
@@ -526,12 +468,12 @@ footer p {
 </footer>
 
 <script>
+/* FILTER GALERI */
 function filterGallery(category, button) {
   const items = document.querySelectorAll('.gallery-item');
 
   items.forEach(item => {
-    if (category === 'all' ||
-        item.dataset.category === category) {
+    if (category === 'all' || item.dataset.category === category) {
       item.style.display = 'block';
     } else {
       item.style.display = 'none';
@@ -544,21 +486,19 @@ function filterGallery(category, button) {
   button.classList.add('active');
 }
 
+/* SEMUA FOTO BISA DIKLIK */
 function openImage(item) {
+  const specialLink = item.dataset.link;
   const image = item.querySelector('img');
-  document.getElementById('lightboxImage').src = image.src;
-  document.getElementById('lightbox').classList.add('show');
-}
 
-function closeImage() {
-  document.getElementById('lightbox').classList.remove('show');
-}
-
-document.addEventListener('keydown', function(event) {
-  if (event.key === 'Escape') {
-    closeImage();
+  // Jika memiliki tautan khusus, buka halaman tersebut
+  if (specialLink) {
+    window.open(specialLink, '_blank', 'noopener,noreferrer');
+  } else {
+    // Jika belum ada tautan khusus, buka gambar ukuran besar
+    window.open(image.src, '_blank', 'noopener,noreferrer');
   }
-});
+}
 </script>
 
 </body>
