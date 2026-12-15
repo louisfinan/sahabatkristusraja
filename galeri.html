@@ -1,0 +1,522 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Galeri Foto | Sahabat Kristus Raja</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #243247;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg,#10243d,#234b70);
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.logo {
+  font-size: 42px;
+  color: #f1cf82;
+  margin-bottom: 12px;
+}
+
+header h1 {
+  color: #f1cf82;
+  font-size: 30px;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin-top: 12px;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* HERO */
+.hero {
+  background:
+    linear-gradient(#10243d88,#10243ddd),
+    url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600');
+  background-position: center;
+  background-size: cover;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 35px 20px;
+  color: white;
+}
+
+.hero h2 {
+  color: #f1cf82;
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* BACK BUTTON */
+.back {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 12px 23px;
+  background: #f1cf82;
+  color: #10243d;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+/* INTRO */
+.container {
+  max-width: 1150px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-title h2 {
+  color: #183754;
+  font-size: 27px;
+}
+
+.section-title p {
+  color: #777;
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* FILTER */
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.filters button {
+  border: 1px solid #183754;
+  background: white;
+  color: #183754;
+  padding: 11px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.filters button:hover,
+.filters button.active {
+  background: #183754;
+  color: #f1cf82;
+}
+
+/* GALLERY GRID */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 5px 20px #00000015;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.gallery-item:hover {
+  transform: translateY(-5px);
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  transition: .5s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.07);
+}
+
+.gallery-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 35px 17px 17px;
+  background: linear-gradient(transparent,#10243deF);
+  color: white;
+}
+
+.gallery-caption h3 {
+  color: #f1cf82;
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+.gallery-caption p {
+  font-size: 12px;
+}
+
+/* LIGHTBOX */
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  background: #071321ed;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.lightbox.show {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 95%;
+  max-height: 85vh;
+  object-fit: contain;
+  border: 3px solid #f1cf82;
+  border-radius: 8px;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 28px;
+  color: white;
+  font-size: 38px;
+  cursor: pointer;
+}
+
+/* ALBUM */
+.album-section {
+  background: white;
+  padding: 45px 20px;
+  text-align: center;
+  margin-top: 55px;
+}
+
+.album-section h2 {
+  color: #183754;
+  margin-bottom: 12px;
+}
+
+.album-section p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.album-button {
+  display: inline-block;
+  background: #183754;
+  color: #f1cf82;
+  padding: 13px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.album-button:hover {
+  background: #b28a40;
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  background: #10243d;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+footer h3 {
+  color: #f1cf82;
+  margin-bottom: 12px;
+}
+
+footer p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* RESPONSIVE */
+@media(max-width:800px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width:500px) {
+  header h1 {
+    font-size: 22px;
+  }
+
+  .hero h2 {
+    font-size: 25px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item img {
+    height: 230px;
+  }
+
+  .filters button {
+    padding: 10px 14px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">✝</div>
+  <h1>SAHABAT KRISTUS RAJA</h1>
+  <p>TOUR • PILGRIMAGE • ADVENTURE</p>
+  <p>Berziarah, Berwisata dan Bersaudara dalam Iman</p>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h2>Galeri Perjalanan Kami</h2>
+    <p>
+      Mengabadikan setiap langkah, setiap doa,<br>
+      dan setiap kebersamaan dalam perjalanan iman.
+    </p>
+    <a href="index.html" class="back">← KEMBALI KE BERANDA</a>
+  </div>
+</section>
+
+<!-- GALERI -->
+<div class="container">
+
+  <div class="section-title">
+    <h2>KENANGAN PERJALANAN</h2>
+    <p>
+      Setiap perjalanan memiliki cerita.<br>
+      Setiap kebersamaan menjadi kenangan yang indah.
+    </p>
+  </div>
+
+  <!-- FILTER -->
+  <div class="filters">
+    <button class="active" onclick="filterGallery('all',this)">SEMUA</button>
+    <button onclick="filterGallery('vietnam',this)">VIETNAM</button>
+    <button onclick="filterGallery('thailand',this)">THAILAND</button>
+    <button onclick="filterGallery('indonesia',this)">INDONESIA</button>
+    <button onclick="filterGallery('vatikan',this)">VATIKAN</button>
+    <button onclick="filterGallery('kegiatan',this)">KEGIATAN</button>
+  </div>
+
+  <!-- FOTO GRID -->
+  <div class="gallery-grid" id="gallery">
+
+    <!-- VIETNAM -->
+    <div class="gallery-item" data-category="vietnam"
+      onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1528127269322-539801943592?w=900"
+      alt="Perjalanan Vietnam">
+      <div class="gallery-caption">
+        <h3>Vietnam</h3>
+        <p>Perjalanan Ziarah dan Wisata</p>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="vietnam"
+      onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900"
+      alt="Pemandangan perjalanan">
+      <div class="gallery-caption">
+        <h3>Kenangan Vietnam</h3>
+        <p>Perjalanan Penuh Pengalaman</p>
+      </div>
+    </div>
+
+    <!-- THAILAND -->
+    <div class="gallery-item" data-category="thailand"
+      onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=900"
+      alt="Bangkok Thailand">
+      <div class="gallery-caption">
+        <h3>Thailand</h3>
+        <p>Bangkok dan Sekitarnya</p>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="thailand"
+      onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=900"
+      alt="Wisata Thailand">
+      <div class="gallery-caption">
+        <h3>Wisata Thailand</h3>
+        <p>Perjalanan Bersama</p>
+      </div>
+    </div>
+
+    <!-- INDONESIA -->
+    <div class="gallery-item" data-category="indonesia"
+      onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900"
+      alt="Bali Indonesia">
+      <div class="gallery-caption">
+        <h3>Indonesia</h3>
+        <p>Pesona Pulau Bali</p>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="indonesia"
+      onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=900"
+      alt="Pemandangan Indonesia">
+      <div class="gallery-caption">
+        <h3>Pesona Nusantara</h3>
+        <p>Wisata dan Kebersamaan</p>
+      </div>
+    </div>
+
+    <!-- VATIKAN -->
+    <div class="gallery-item" data-category="vatikan"
+      onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?w=900"
+      alt="Roma Italia">
+      <div class="gallery-caption">
+        <h3>Roma dan Vatikan</h3>
+        <p>Perjalanan Ziarah Iman</p>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="vatikan"
+      onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1525874684015-58379d421a52?w=900"
+      alt="Italia">
+      <div class="gallery-caption">
+        <h3>Italia</h3>
+        <p>Jejak Sejarah Gereja</p>
+      </div>
+    </div>
+
+    <!-- KEGIATAN -->
+    <div class="gallery-item" data-category="kegiatan"
+      onclick="openImage(this)">
+      <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=900"
+      alt="Kebersamaan">
+      <div class="gallery-caption">
+        <h3>Kebersamaan</h3>
+        <p>Persaudaraan dalam Iman</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeImage()">
+  <span class="close">&times;</span>
+  <img id="lightboxImage" src="" alt="Foto galeri">
+</div>
+
+<!-- GOOGLE PHOTOS ALBUM -->
+<section class="album-section">
+  <h2>ALBUM FOTO LENGKAP</h2>
+  <p>
+    Lihat dokumentasi foto perjalanan kami<br>
+    dalam album lengkap Sahabat Kristus Raja.
+  </p>
+
+  <a href="LINK_GOOGLE_PHOTOS_ANDA"
+     class="album-button"
+     target="_blank"
+     rel="noopener">
+    📸 BUKA ALBUM FOTO
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <h3>SAHABAT KRISTUS RAJA</h3>
+  <p>Travel with Faith • Journey with Love</p>
+  <p>Berziarah • Berwisata • Bersaudara</p>
+  <p>© Copyright 2027 Sahabat Kristus Raja</p>
+</footer>
+
+<script>
+function filterGallery(category, button) {
+  const items = document.querySelectorAll('.gallery-item');
+
+  items.forEach(item => {
+    if (category === 'all' ||
+        item.dataset.category === category) {
+      item.style.display = 'block';
+    } else {
+      item.style.display = 'none';
+    }
+  });
+
+  document.querySelectorAll('.filters button')
+    .forEach(btn => btn.classList.remove('active'));
+
+  button.classList.add('active');
+}
+
+function openImage(item) {
+  const image = item.querySelector('img');
+  document.getElementById('lightboxImage').src = image.src;
+  document.getElementById('lightbox').classList.add('show');
+}
+
+function closeImage() {
+  document.getElementById('lightbox').classList.remove('show');
+}
+
+document.addEventListener('keydown', function(event) {
+  if (event.key === 'Escape') {
+    closeImage();
+  }
+});
+</script>
+
+</body>
+</html>
