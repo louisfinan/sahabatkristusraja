@@ -1,0 +1,485 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Galeri Video | Sahabat Kristus Raja</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #243247;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg,#10243d,#234b70);
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.logo {
+  font-size: 42px;
+  color: #f1cf82;
+  margin-bottom: 12px;
+}
+
+header h1 {
+  color: #f1cf82;
+  font-size: 30px;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* HERO */
+.hero {
+  background:
+    linear-gradient(#10243d88,#10243ddd),
+    url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1600');
+  background-size: cover;
+  background-position: center;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 35px 20px;
+  color: white;
+}
+
+.hero h2 {
+  color: #f1cf82;
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 12px 23px;
+  background: #f1cf82;
+  color: #10243d;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1150px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-title h2 {
+  color: #183754;
+  font-size: 27px;
+}
+
+.section-title p {
+  color: #777;
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* FILTER */
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.filters button {
+  border: 1px solid #183754;
+  background: white;
+  color: #183754;
+  padding: 11px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.filters button.active,
+.filters button:hover {
+  background: #183754;
+  color: #f1cf82;
+}
+
+/* VIDEO GRID */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 25px;
+}
+
+.video-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #00000012;
+  transition: .3s;
+}
+
+.video-card:hover {
+  transform: translateY(-5px);
+}
+
+.video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #10243d;
+}
+
+.video-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-content {
+  padding: 20px;
+}
+
+.video-content span {
+  display: inline-block;
+  background: #f3ead5;
+  color: #78591d;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 10px;
+  margin-bottom: 12px;
+}
+
+.video-content h3 {
+  color: #183754;
+  font-size: 18px;
+  margin-bottom: 9px;
+}
+
+.video-content p {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* YOUTUBE CHANNEL */
+.youtube-section {
+  background: white;
+  padding: 45px 20px;
+  text-align: center;
+  margin-top: 55px;
+}
+
+.youtube-section h2 {
+  color: #183754;
+  margin-bottom: 12px;
+}
+
+.youtube-section p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.youtube-button {
+  display: inline-block;
+  background: #183754;
+  color: #f1cf82;
+  padding: 14px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.youtube-button:hover {
+  background: #b28a40;
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  background: #10243d;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+footer h3 {
+  color: #f1cf82;
+  margin-bottom: 12px;
+}
+
+footer p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* MOBILE */
+@media(max-width:700px) {
+  header h1 {
+    font-size: 22px;
+  }
+
+  .hero h2 {
+    font-size: 26px;
+  }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filters button {
+    padding: 10px 13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">✝</div>
+  <h1>SAHABAT KRISTUS RAJA</h1>
+  <p>TOUR • PILGRIMAGE • ADVENTURE</p>
+  <p>Berziarah, Berwisata dan Bersaudara dalam Iman</p>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h2>Galeri Video Perjalanan</h2>
+    <p>
+      Mengabadikan cerita perjalanan,<br>
+      persaudaraan dan pengalaman iman.
+    </p>
+    <a href="index.html" class="back">← KEMBALI KE BERANDA</a>
+  </div>
+</section>
+
+<!-- VIDEO GALLERY -->
+<div class="container">
+
+  <div class="section-title">
+    <h2>VIDEO KENANGAN PERJALANAN</h2>
+    <p>
+      Saksikan kembali momen indah perjalanan
+      Sahabat Kristus Raja.
+    </p>
+  </div>
+
+  <!-- FILTER -->
+  <div class="filters">
+    <button class="active" onclick="filterVideos('all',this)">SEMUA</button>
+    <button onclick="filterVideos('vietnam',this)">VIETNAM</button>
+    <button onclick="filterVideos('thailand',this)">THAILAND</button>
+    <button onclick="filterVideos('singapore',this)">SINGAPORE</button>
+    <button onclick="filterVideos('malaysia',this)">MALAYSIA</button>
+    <button onclick="filterVideos('indonesia',this)">INDONESIA</button>
+    <button onclick="filterVideos('vatikan',this)">VATIKAN</button>
+    <button onclick="filterVideos('kegiatan',this)">KEGIATAN</button>
+  </div>
+
+  <!-- VIDEO CARDS -->
+  <div class="video-grid" id="videoGrid">
+
+    <!-- VIETNAM -->
+    <div class="video-card" data-category="vietnam">
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/VIDEO_ID_VIETNAM"
+          title="Video Ziarah Vietnam"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <div class="video-content">
+        <span>VIETNAM</span>
+        <h3>Ziarah Vietnam</h3>
+        <p>Đà Nẵng • Huế • La Vang • Ho Chi Minh</p>
+      </div>
+    </div>
+
+    <!-- THAILAND -->
+    <div class="video-card" data-category="thailand">
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/VIDEO_ID_THAILAND"
+          title="Video Thailand"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <div class="video-content">
+        <span>THAILAND</span>
+        <h3>Wisata Thailand</h3>
+        <p>Bangkok • Chantaburi • Pattaya</p>
+      </div>
+    </div>
+
+    <!-- SINGAPORE -->
+    <div class="video-card" data-category="singapore">
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/VIDEO_ID_SINGAPORE"
+          title="Video Singapore"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <div class="video-content">
+        <span>SINGAPORE</span>
+        <h3>Perjalanan Singapore</h3>
+        <p>Marina Bay • Merlion • Singapore City</p>
+      </div>
+    </div>
+
+    <!-- MALAYSIA -->
+    <div class="video-card" data-category="malaysia">
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/VIDEO_ID_MALAYSIA"
+          title="Video Malaysia"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <div class="video-content">
+        <span>MALAYSIA</span>
+        <h3>Perjalanan Malaysia</h3>
+        <p>Kuala Lumpur • Penang • Malaysia</p>
+      </div>
+    </div>
+
+    <!-- INDONESIA -->
+    <div class="video-card" data-category="indonesia">
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/VIDEO_ID_INDONESIA"
+          title="Video Indonesia"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <div class="video-content">
+        <span>INDONESIA</span>
+        <h3>Ziarah & Wisata Indonesia</h3>
+        <p>Yogyakarta • Surabaya • Bali</p>
+      </div>
+    </div>
+
+    <!-- VATIKAN -->
+    <div class="video-card" data-category="vatikan">
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/VIDEO_ID_VATIKAN"
+          title="Video Ziarah Vatikan"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <div class="video-content">
+        <span>VATIKAN</span>
+        <h3>Ziarah Vatikan 2027</h3>
+        <p>Roma • Vatikan • Assisi • Italia</p>
+      </div>
+    </div>
+
+    <!-- KEGIATAN -->
+    <div class="video-card" data-category="kegiatan">
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/VIDEO_ID_KEGIATAN"
+          title="Video Kegiatan Sahabat Kristus Raja"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <div class="video-content">
+        <span>KEGIATAN</span>
+        <h3>Kegiatan Sahabat Kristus Raja</h3>
+        <p>Persaudaraan • Pelayanan • Kebersamaan</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- YOUTUBE CHANNEL -->
+<section class="youtube-section">
+  <h2>SAHABAT KRISTUS RAJA DI YOUTUBE</h2>
+  <p>
+    Saksikan lebih banyak dokumentasi perjalanan,
+    video ziarah dan kegiatan komunitas kami.
+  </p>
+
+  <a href="LINK_CHANNEL_YOUTUBE_ANDA"
+     class="youtube-button"
+     target="_blank"
+     rel="noopener">
+    ▶ KUNJUNGI CHANNEL YOUTUBE
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <h3>SAHABAT KRISTUS RAJA</h3>
+  <p>Travel with Faith • Journey with Love</p>
+  <p>Berziarah • Berwisata • Bersaudara</p>
+  <p>© Copyright 2027 Sahabat Kristus Raja</p>
+</footer>
+
+<script>
+function filterVideos(category, button) {
+  const cards = document.querySelectorAll('.video-card');
+
+  cards.forEach(card => {
+    card.style.display =
+      category === 'all' ||
+      card.dataset.category === category
+      ? 'block'
+      : 'none';
+  });
+
+  document.querySelectorAll('.filters button')
+    .forEach(btn => btn.classList.remove('active'));
+
+  button.classList.add('active');
+}
+</script>
+
+</body>
+</html>
